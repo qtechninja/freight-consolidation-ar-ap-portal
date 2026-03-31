@@ -1,0 +1,19 @@
+{
+  "name": "Freight Consolidation & AR/AP Portal",
+  "slug": "freight-consolidation-ar-ap-portal",
+  "created_at": "2026-03-31T15:22:57.787Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://freight-consolidation-ar-ap-portal-web.onrender.com",
+    "backend_prod": "https://freight-consolidation-ar-ap-portal-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
